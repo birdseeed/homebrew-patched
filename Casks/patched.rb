@@ -1,6 +1,6 @@
 cask "patched" do
-  version "0.6.6"
-  sha256 "ca9864806d09961cc32861c7a852e4a5f7b696362d4cb405f12d13293027148f"
+  version "0.6.7"
+  sha256 "5f869e8c4df94ea8bedea2a77d43a2adff090a0c4162c069758cbd7c77978d08"
 
   url "https://github.com/birdseeed/patched/releases/download/v#{version}/Patched-#{version}.dmg"
   name "Patched"
